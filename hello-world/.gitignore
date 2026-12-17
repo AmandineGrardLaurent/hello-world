@@ -357,5 +357,6 @@ venv.bak/
 # Misc
 cython_debug/
 
+.aws-sam
 
 # End of https://www.gitignore.io/api/osx,linux,python,windows,pycharm,visualstudiocode
